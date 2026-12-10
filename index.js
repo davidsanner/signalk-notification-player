@@ -696,13 +696,13 @@ module.exports = function (app) {
         },
         enableEmergencies: {
           type: 'string',
-          enum: notificationTypes,
+          enum: [...notificationTypes],
           title: 'Emergency - Playback Method',
           default: 'continuous'
         },
         emergencyAudioFile: {
           type: 'string',
-          enum: notificationFiles,
+          enum: [...notificationFiles],
           title: 'Emergency - Notification Sound',
           default: notificationSounds.emergency
         },
@@ -723,13 +723,13 @@ module.exports = function (app) {
         },
         enableAlarms: {
           type: 'string',
-          enum: notificationTypes,
+          enum: [...notificationTypes],
           title: 'Alarm - Playback Method',
           default: 'continuous'
         },
         alarmAudioFile: {
           type: 'string',
-          enum: notificationFiles,
+          enum: [...notificationFiles],
           title: 'Alarm - Notification Sound',
           default: notificationSounds.alarm
         },
@@ -750,13 +750,13 @@ module.exports = function (app) {
         },
         enableWarnings: {
           type: 'string',
-          enum: notificationTypes,
+          enum: [...notificationTypes],
           title: 'Warning - Playback Method',
           default: 'single notice'
         },
         warnAudioFile: {
           type: 'string',
-          enum: notificationFiles,
+          enum: [...notificationFiles],
           title: 'Warn - Notification Sound',
           default: notificationSounds.warn
         },
@@ -777,13 +777,13 @@ module.exports = function (app) {
         },
         enableAlerts: {
           type: 'string',
-          enum: notificationTypes,
+          enum: [...notificationTypes],
           title: 'Alert - Playback Method',
           default: 'single notice'
         },
         alertAudioFile: {
           type: 'string',
-          enum: notificationFiles,
+          enum: [...notificationFiles],
           title: 'Alert - Notification Sound',
           default: notificationSounds.alert
         },
@@ -868,7 +868,7 @@ module.exports = function (app) {
               },
               alarmType: {
                 type: 'string',
-                enum: notificationTypes,
+                enum: [...notificationTypes],
                 title: 'Playback Method',
                 default: 'single notice'
               },
@@ -881,7 +881,7 @@ module.exports = function (app) {
 */
               alarmAudioFile: {
                 type: 'string',
-                enum: notificationFiles,
+                enum: [...notificationFiles],
                 title: 'Playback Sound',
                 default: notificationSounds.emergency
               },
