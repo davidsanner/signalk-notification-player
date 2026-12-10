@@ -11,8 +11,11 @@
     "signalk-node-server-plugin",
     "signalk-category-notifications"
   ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "signalk": {
-    "appIcon": "./icon.png",
+    "appIcon": "public/icon.png",
     "displayName": "Notification Player"
   },
   "homepage": "https://github.com/davidsanner/signalk-notification-player",
